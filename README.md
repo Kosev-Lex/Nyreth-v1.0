@@ -8,7 +8,7 @@ Download the latest versions from the Releases section.
 
 ## Components
 
-* Nyreth Nyr Tile Creation Browser 1.0.zip
+* Nyreth Nyr Tile Creation Browser 1.0.1.zip (updated 28 March 2026)
 * NYR Viewer v1.0.exe
 
 ## Notes
